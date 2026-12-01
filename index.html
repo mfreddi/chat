@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Twitch, VK Live, Kick и YouTube в одном чате: озвучка сообщений, донаты и алерты, события стрима, оверлеи, мини-игры, турниры, колесо фортуны и рулетка для OBS."
+      content="Twitch, VK Live, Kick и YouTube в одном чате: озвучка сообщений, донаты и алерты, автоматизации, сценарии Алисы и Tuya / Smart Life, оверлеи и игры для OBS."
     />
     <link rel="canonical" href="https://chat.mfred.ru/" />
     <meta property="og:type" content="website" />
@@ -15,7 +15,7 @@
     <meta property="og:title" content="mFchat — все чаты в одном окне" />
     <meta
       property="og:description"
-      content="Twitch, VK Live, Kick и YouTube в одной ленте: озвучка сообщений, донаты и алерты, события стрима, оверлеи, мини-игры, турниры, колесо фортуны и рулетка для OBS. Бесплатно, с автообновлениями."
+      content="Twitch, VK Live, Kick и YouTube в одной ленте: озвучка сообщений, донаты и алерты, автоматизации, сценарии Алисы и Tuya / Smart Life, оверлеи и игры для OBS. Бесплатно, с автообновлениями."
     />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="mFchat — все чаты в одном окне" />
@@ -344,6 +344,7 @@
         flex-direction: column;
         gap: 8px;
       }
+      .card[id] { scroll-margin-top: 96px; }
       .card-head {
         display: flex;
         align-items: center;
@@ -632,7 +633,7 @@
             <span class="eyebrow"><span class="dot"></span> возможности</span>
             <h2>Всё, что раньше жило в куче вкладок и пары ботов</h2>
             <p>
-              Чат, модерация, озвучка, донаты и алерты, события, мини-игры, рулетка и оверлеи для
+              Чат, озвучка, донаты, алерты, автоматизации, умный дом, мини-игры и оверлеи для
               OBS — в одной программе, которая обновляется сама.
             </p>
           </div>
@@ -726,6 +727,51 @@
                 (DonatePay, DonationAlerts, DonateX, MemeAlerts) или нашим (Edge, Яндекс). Кнопка
                 пропуска в шапке окна, а в OBS — док-панель: последние донаты, «Повторить» и
                 «Пропустить».
+              </p>
+            </div>
+            <div class="card wide" id="smart-home">
+              <div class="card-head">
+                <div class="ic">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10Z" />
+                    <path d="M9 21v-8h6v8" />
+                  </svg>
+                </div>
+                <h3>Умный дом: Алиса и Smart Life</h3>
+              </div>
+              <p>
+                Зритель выкупает награду — включается сценарий подсветки. Через заданное время
+                запускается выбранный сценарий возврата. Световые цепочки идут по очереди,
+                чтобы награды не перебивали друг друга. mFchat должен оставаться запущенным.
+              </p>
+              <p>
+                Готовые сценарии «Дома с Алисой» — бесплатно. В обновлении 0.5.40 —
+                <strong>Tuya / Smart Life для mFchat Pro</strong>: подключение по коду пользователя
+                и QR-коду из приложения на телефоне. Устройства и сценарии должны быть добавлены
+                в соответствующее приложение умного дома.
+              </p>
+            </div>
+            <div class="card wide" id="automations">
+              <div class="card-head">
+                <div class="ic">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="6" height="6" rx="1" />
+                    <rect x="15" y="15" width="6" height="6" rx="1" />
+                    <path d="M6 9v9h9M9 6h9v9" />
+                  </svg>
+                </div>
+                <h3>Автоматизации под события стрима</h3>
+              </div>
+              <p>
+                Награда, донат или подписка запускает настроенные действия: свет, алерт,
+                сцену OBS или ответ в чат. В 0.5.40 — список с поиском и группами, шаблоны,
+                редактор шагов и отдельная схема для сложных цепочек. Случайный цвет можно
+                выбрать одним шагом; история показывает результат каждого запуска.
+              </p>
+              <p>
+                Основной редактор и сценарии Алисы бесплатны. <strong>Общие наборы действий —
+                в mFchat Pro</strong>: собери цепочку один раз и используй в нескольких
+                автоматизациях. Сохранение правок не прерывает уже принятые запуски.
               </p>
             </div>
             <div class="card solo">
